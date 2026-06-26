@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;500;700&display=swap');
+
+.final{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:100px 20px;
+
+background:
+
+radial-gradient(circle,#2d003b,#090012,#000);
+
+overflow:hidden;
+
+}
+
+.final-card{
+
+max-width:900px;
+
+width:100%;
+
+padding:70px;
+
+border-radius:30px;
+
+text-align:center;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.1);
+
+box-shadow:
+
+0 0 40px rgba(255,20,147,.3);
+
+color:white;
+
+}
+
+.balloons{
+
+font-size:70px;
+
+margin-bottom:20px;
+
+animation:float 3s infinite;
+
+}
+
+.final h3{
+
+letter-spacing:4px;
+
+color:#ff8fb1;
+
+margin-bottom:15px;
+
+}
+
+.final h1{
+
+font-family:Pacifico,cursive;
+
+font-size:80px;
+
+color:#ffc1df;
+
+text-shadow:
+
+0 0 20px hotpink;
+
+}
+
+.final h2{
+
+font-size:45px;
+
+margin-bottom:35px;
+
+}
+
+.cake{
+
+font-size:120px;
+
+animation:bounce 2s infinite;
+
+}
+
+.final p{
+
+margin-top:30px;
+
+font-size:22px;
+
+line-height:2;
+
+color:#f5f5f5;
+
+}
+
+.final button{
+
+margin-top:40px;
+
+padding:18px 45px;
+
+font-size:20px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+background:linear-gradient(90deg,#ff4d88,#ff7db3);
+
+color:white;
+
+transition:.3s;
+
+}
+
+.final button:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 0 30px hotpink;
+
+}
+
+.final h4{
+
+margin-top:50px;
+
+font-size:34px;
+
+color:#ff9fc8;
+
+}
+
+.final h5{
+
+font-size:22px;
+
+margin-top:10px;
+
+opacity:.8;
+
+}
+
+@keyframes bounce{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+}
+
+@keyframes float{
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.final-card{
+
+padding:35px;
+
+}
+
+.final h1{
+
+font-size:52px;
+
+}
+
+.final h2{
+
+font-size:30px;
+
+}
+
+.cake{
+
+font-size:80px;
+
+}
+
+.final p{
+
+font-size:17px;
+
+}
+
+.final button{
+
+font-size:16px;
+
+padding:15px 30px;
+
+}
+
+}

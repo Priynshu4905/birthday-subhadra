@@ -1,0 +1,32 @@
+.hearts-container{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:1;
+}
+
+.heart{
+    position:absolute;
+    bottom:-40px;
+    font-size:22px;
+    animation:floatHeart linear infinite;
+}
+
+@keyframes floatHeart{
+
+0%{
+transform:translateY(0) scale(.6);
+opacity:0;
+}
+
+20%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh) scale(1.4);
+opacity:0;
+}
+
+}
